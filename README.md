@@ -28,13 +28,13 @@ curl -s https://raw.githubusercontent.com/edice1314/trackers/main/dns-routeros.r
 /import dns-routeros.rsc
 ```
 
-> 注意：此脚本将 tracker 域名 CNAME 到 `cflt.mingxuele.com`，共 112 条规则。
+> 注意：此脚本将 tracker 域名 CNAME 到 `cflt.mingxuele.com`，共 111 条规则。
 
 ## 统计信息
 
-- **Tracker数量**: 136
-- **RouterOS DNS规则**: 112
-- **最后更新**: 2026-11-28 07:08:39 UTC
+- **Tracker数量**: 135
+- **RouterOS DNS规则**: 111
+- **最后更新**: 2026-11-29 06:40:54 UTC
 - **更新频率**: 每天自动更新
 
 ## 数据源
