@@ -34,7 +34,7 @@ curl -s https://raw.githubusercontent.com/edice1314/trackers/main/dns-routeros.r
 
 - **Tracker数量**: 146
 - **RouterOS DNS规则**: 122
-- **最后更新**: 2026-12-08 10:29:28 UTC
+- **最后更新**: 2026-12-09 10:37:59 UTC
 - **更新频率**: 每天自动更新
 
 ## 数据源
